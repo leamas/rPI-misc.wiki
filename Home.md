@@ -47,7 +47,7 @@ Of course, your own will be different. There are lot's of info out there how to 
 
     iface wlan0 inet manual
 
-In the end, the network setup will differ for all users. In the end you should be able to start/stop the interfaces using for example `ifup eth0` and `ifdown eth0`.
+In the end, the network setup will differ for all users. You should be able to start/stop the interfaces using for example `ifup eth0` and `ifdown eth0` when configuration is complete.
 
 
 
