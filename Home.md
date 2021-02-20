@@ -8,6 +8,8 @@ My overall ideas for the setup:
   - Make a clean setup with standard Debian network settings, and without the dreaded dhcpcd server.
   - Use standard tools like ifup and ifdown rather than wg-quick.
 
+This example is also based on a cable connection with a static IP address where the rPI is the server.
+
 
 ### Initial setup:
 
@@ -24,6 +26,30 @@ Check that we have the right kernel:
 
      $ uname -r
      5.10.11-v7+
+
+### Create a standard, Debian network configuration
+
+Probably not necessary for wireguard, but this way all interfaces could be used the same way.
+
+Disable  the dhcpcp daemon once and for all:
+
+    $ sudo systemctl disable --now dhcpcd.service
+    $ sudo systemctl mask dhcpcd.service
+
+I am using a cable connection with a fixed IP address. For this, I first create /etc/network/interfaces.d/eth0 which looks like:
+
+    auto eth0
+    iface eth0 inet static
+        address 192.168.50.11/24
+        gateway 192.168.50.1
+
+Of course, your own will be different. There are lot's of info out there how to write these files. I don't really use the wlan interface, it's configured in a file /etc/network/interfaces.d/wlan0 which looks like:
+
+    iface wlan0 inet manual
+
+In the end, the network setup will differ for all users. In the end you should be able to start/stop the interfaces using for example `ifup eth0` and `ifdown eth0`.
+
+
 
 ### Install wireguard user-space tools.
 
