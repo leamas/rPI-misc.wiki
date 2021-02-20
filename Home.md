@@ -43,7 +43,7 @@ I am using a cable connection with a fixed IP address. For this, I first create 
         address 192.168.50.11/24
         gateway 192.168.50.1
 
-Of course, your own will be different. There are lot's of info out there how to write these files. I don't really use the wlan interface, it's configured in a file_ /etc/network/interfaces.d/wlan0_ which looks like:
+Of course, your own will be different. There are lot's of info out there how to write these files. I don't really use the wlan interface, it's configured in a file _/etc/network/interfaces.d/wlan0_ which looks like:
 
     iface wlan0 inet manual
 
