@@ -120,7 +120,7 @@ AllowedIPs here reflects a single host, you might want to add a network like 192
 
 The wg0 interface is brought up/down using `sudo ifup wg0` and `sudo ifdown wg0`. The logs from wireguard is minimal, and not really helpful.
 
-The commands in_ /etc/network/interfaces.d/wg0_ are useful to test things:
+The commands in _/etc/network/interfaces.d/wg0_ are useful to test things:
 
     
     $ sudo ip link add wg0 type wireguard
