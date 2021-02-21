@@ -13,7 +13,7 @@ This example is also based on a cable connection with a static IP address where 
 
 ### Initial setup:
 
-Clean up unused, large stuff to speedup updates.
+Clean up unused, large stuff to speed up updates.
 
      $ sudo apt remove libreoffice\* wolfram\*
           
@@ -118,7 +118,7 @@ AllowedIPs here reflects a single host, you might want to add a network like 192
 
 ### Running and troubleshooting
 
-The wg0 interface is brought up/down using `sudo ifup wg0` and `sudo ifdown wg0`. The logs from wireguard is minimal, and not really helpful.
+The wg0 interface is brought up/down using `sudo ifup wg0` and `sudo ifdown wg0`. The logs from wireguard are minimal, and not really helpful.
 
 The commands in _/etc/network/interfaces.d/wg0_ are useful to test things:
 
